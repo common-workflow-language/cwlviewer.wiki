@@ -34,13 +34,13 @@ WHERE {
 ```
 
 ## Steps
-Incomplete, still needs source links
 ```
-SELECT ?step ?run ?runtype ?label ?doc
+SELECT ?step ?run ?runtype ?src ?label ?doc
 WHERE {
     ?wf Workflow:steps ?step .
     ?step cwl:run ?run .
     ?run rdf:type ?runtype .
+    OPTIONAL { ?step cwl:in ?src }
     OPTIONAL { ?run sld:label ?label }
     OPTIONAL { ?run sld:doc ?doc }
 }
