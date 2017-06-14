@@ -35,14 +35,14 @@ WHERE {
 
 ## Steps
 ```
-SELECT ?step ?run ?runtype ?label ?doc ?src
+SELECT ?step ?run ?runtype ?label ?doc ?stepinput ?src
 WHERE {
     ?wf Workflow:steps ?step .
     ?step cwl:run ?run .
     ?run rdf:type ?runtype .
     OPTIONAL { 
-        ?stepinput cwl:source ?src .
-        ?step cwl:in ?stepinput
+        ?step cwl:in ?stepinput .
+        ?stepinput cwl:source ?src
     }
     OPTIONAL { ?run sld:label ?label }
     OPTIONAL { ?run sld:doc ?doc }
