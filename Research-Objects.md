@@ -1,6 +1,6 @@
 # Basic
-- [ ] cwltool --print-rdf
-- [ ] cwltool --pack
+- [x] cwltool --print-rdf
+- [x] cwltool --pack
 - [x] SVG format diagram
 - [x] PNG format diagram (thumbnail?)
 - [ ] Link to docker image(s)
