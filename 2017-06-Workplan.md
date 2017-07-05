@@ -4,13 +4,13 @@ This is a draft workplan for CWL Viewer during Summer 2017.
 
 Ideas:
 
-* Use reference implementation's RDF export instead of own JSON parsing
-* myExperiment integration, improve Research Object generation
-* Other import methods than GitHub
-* Command line tool or REST API -> generate diagram
-* Command line tool with ontology information
-* Visualize nested workflows inline
-* Workflow comparison
-* table/graph disconnect UX issue?
+- [x] Use reference implementation's RDF export instead of own JSON parsing
+- [x] Command line tool or REST API -> generate diagram
+- [ ] Improve Research Object generation - [see here](https://github.com/common-workflow-language/cwlviewer/wiki/Research-Objects)
+- [ ] Other import methods than GitHub
+- [ ] Visualize nested workflows inline
+- [ ] myExperiment integration
+- [ ] Workflow comparison
+- [ ] table/graph disconnect UX issue?
 
 Main idea is to switch to `cwltool` to parse RDF, then query that for visualization. That means we can then handle CWL from "anywhere", not just GitHub.  We can still recognize GitHub URLs and do the git lookup to find contributors and add links back.
