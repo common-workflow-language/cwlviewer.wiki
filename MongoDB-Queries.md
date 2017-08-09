@@ -13,3 +13,6 @@ db.workflow.aggregate(
     }
   ]
 )
+```
+
+TODO: Brainstorm criteria for which 'main' version to use, e.g. default to 'master' if it exists, otherwise a branch name over a commit ID etc
