@@ -6,8 +6,8 @@ Ideas:
 
 - [x] Use reference implementation's RDF export instead of own JSON parsing
 - [x] Command line tool or REST API -> generate diagram
-- [ ] Improve Research Object generation - [see here](https://github.com/common-workflow-language/cwlviewer/wiki/Research-Objects)
-- [ ] Other import methods than GitHub
+- [x] Improve Research Object generation - [see here](https://github.com/common-workflow-language/cwlviewer/wiki/Research-Objects)
+- [x] Other import methods than GitHub
 - [ ] Visualize nested workflows inline
 - [ ] myExperiment integration
 - [ ] Workflow comparison
