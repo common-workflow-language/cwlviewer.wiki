@@ -22,3 +22,11 @@ Example:
 * https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main
 * https://cdn.rawgit.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
 * https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl 
+
+## References
+
+* https://github.com/common-workflow-language/cwlviewer/issues/146
+* https://github.com/common-workflow-language/cwlviewer/pull/158
+* https://w3id.org/
+* http://www.w3.org/TR/cooluris/
+* https://doi.org/10.1371/journal.pbio.2001414
