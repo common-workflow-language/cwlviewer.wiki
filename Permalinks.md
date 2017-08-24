@@ -2,7 +2,7 @@
 
 The CWL permalink URI scheme is composed like this:
 
-    https://w3id.org/cwl/v/{scheme}/{commit}/{path}#{anchor}
+    https://w3id.org/cwl/view/{scheme}/{commit}/{path}#{anchor}
 
 * `https://w3id.org/cwl/v/` fixed prefix at permalink service https://w3id.org/ (`/cwl` is our namespace)
 * `{scheme}` - source code management protocol, currently only `git` supported:
@@ -11,3 +11,14 @@ The CWL permalink URI scheme is composed like this:
   * `#{anchor}` - an optional anchor, e.g. `#main` as-is from `cwltool --print-rdf` ; not passed on to server
 
 Any `git` permalinks are resolved using https://view.commonwl.org/git which will see if it knows about that particular git commit in any of its indexed public workflows - however anyone can mint these permalinks for `.cwl` files in any public or private git repository. (If it is later added to the CWL viewer the link would resolve)
+
+## Example
+
+Example:
+
+  * https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl#main
+    
+..which correspond to:
+* https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main
+* https://cdn.rawgit.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
+* https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl 
