@@ -10,7 +10,7 @@ The CWL permalink URI scheme is composed like this:
   * `{path}` - relative path to `.cwl` file within a checkout of that git commit
   * `#{anchor}` - an optional anchor, e.g. `#main` as-is from `cwltool --print-rdf` ; not passed on to server
 
-Any `git` permalinks are resolved using https://view.commonwl.org/git which will see if it knows about that particular git commit in any of its indexed public workflows - however anyone can mint these permalinks for `.cwl` files in any public or private git repository. (If it is later added to the CWL viewer the link would resolve)
+Any `git` permalinks are resolved using https://view.commonwl.org/git which  - if it knows about that particular git commit - will content-negotiate to provide various representations. Anyone can mint these permalinks for `.cwl` files for a given commit in any public or private git repository, given no uncommitted files or git submodules. 
 
 ## Example
 
