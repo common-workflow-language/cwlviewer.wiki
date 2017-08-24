@@ -4,7 +4,7 @@ The CWL permalink URI scheme is composed like this:
 
     https://w3id.org/cwl/view/{scheme}/{commit}/{path}#{anchor}
 
-* `https://w3id.org/cwl/v/` fixed prefix at permalink service https://w3id.org/ (`/cwl` is our namespace)
+* `https://w3id.org/cwl/view/` fixed prefix at permalink service https://w3id.org/ (`/cwl` is our namespace)
 * `{scheme}` - source code management protocol, currently only `git` supported:
   * `{commit}` - full git commit sha1 id (no branches or short commits allowed)
   * `{path}` - relative path to `.cwl` file within a checkout of that git commit
