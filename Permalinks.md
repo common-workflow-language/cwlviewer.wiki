@@ -40,7 +40,7 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 | `image/png` | `png` | Workflow diagram in bitmap PNG format |
 | `application/vnd.wf4ever.robundle+zip` | `ro` | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
 | `application/zip` | `zip` | (same as above) | 
-| `text/x-yaml` | `yaml` | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file, e.g. https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl |
+| `text/x-yaml` | `yaml` | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
 | `application/octet-stream` | `raw` | (same as above) |
 
 For example, using `curl` to request RDF in [Turtle format](https://www.w3.org/TR/turtle/):
