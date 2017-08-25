@@ -8,7 +8,7 @@
 # Intermediate
 - [x] "retrievedFrom" on the SVG to REST URI
 - [ ] "createdWith" links to cwltool for the others
-- [ ] separate prov file with more details (e.g. git commits)
+- [X] separate prov file with more details (e.g. git commits)
 
 # Advanced
 - [x] Propagation of authors and contributors - anyone writing one of the workflows becomes authors of the whole RO
