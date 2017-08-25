@@ -29,7 +29,7 @@ If git commit behind the permalink is recognized by the public CWL Viewer, then 
 
 Note that some of these may perform HTTP redirects, so use `curl -L` or equivalent.
 
-| `Accept: ` | `?format=` | Description | 
+| `Accept: ` mediatype | `?format=` | Description | 
 | ---------- | ---------- | ----------- |
 | `text/html`| `html`| Redirects to Browser view on workflow, e.g. https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main |
 | `application/json` | `json` | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
