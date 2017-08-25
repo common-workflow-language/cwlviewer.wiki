@@ -31,8 +31,8 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 
 | `Accept: ` mediatype | `?format=` | Description | 
 | ---------- | ---------- | ----------- |
-| `text/html`| `html`| Redirects to Browser view on workflow, e.g. https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main |
-| `application/json` | `json` | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
+| `text/html`| `html`| Redirects to Browser view on workflow |
+| `application/json` | `json` (but see [#166](https://github.com/common-workflow-language/cwlviewer/issues/166)) | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
 | `text/turtle` | `turtle` |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
 | `application/ld+json` | `jsonld` | RDF [JSON-LD format](https://json-ld.org/) |
 | `application/rdf+xml` | `rdfxml` | [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) (not recommended) |
@@ -41,7 +41,7 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 | `application/vnd.wf4ever.robundle+zip` | `ro` | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
 | `application/zip` | `zip` | (same as above) | 
 | `text/x-yaml` | `yaml` | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file, e.g. https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl |
-| `application/octet-stream` | `raw` | (same as above, works for any file in repository) |
+| `application/octet-stream` | `raw` | (same as above) |
 
 For example, using `curl` to request RDF in [Turtle format](https://www.w3.org/TR/turtle/):
 
@@ -58,6 +58,8 @@ curl -o workflow.svg -L -H "Accept: image/svg+xml" https://w3id.org/cwl/view/git
 ### Raw 
 
 If you use `curl` or `wget` without any content negotiation, the server will default to the `application/octet-stream` redirect to the raw YAML file in [CWL format](https://w3id.org/cwl/). If you are accessing the permalink with a browser it should redirect to the `text/html` view unless you force it with `?format=`, e.g. https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=raw
+
+In theory `?format=raw` should work for any file in that git repository. (but see [#167](https://github.com/common-workflow-language/cwlviewer/issues/167))
 
 Note that the raw redirects only works for repositories hosted at https://github.com/ or https://gitlab.com/
 
