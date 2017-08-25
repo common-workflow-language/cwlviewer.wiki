@@ -8,7 +8,7 @@ The CWL permalink URI scheme is composed like this:
 * `{scheme}` - source code management protocol, currently only `git` supported:
   * `{commit}` - full git commit sha1 id (no branches or short commits allowed)
   * `{path}` - relative path to `.cwl` file within a checkout of that git commit
-  * `#{anchor}` - an optional anchor, e.g. `#main` as-is from `cwltool --print-rdf` ; not passed on to server
+  * `#{fragment}` - an optional fragment, e.g. `#main` as-is from `cwltool --print-rdf` ; not passed on to server
 
 Any `git` permalinks are resolved using https://view.commonwl.org/git which  - if it knows about that particular git commit - will content-negotiate to provide various representations. Anyone can mint these permalinks for `.cwl` files for a given commit in any public or private git repository, given no uncommitted files or git submodules. 
 
@@ -22,6 +22,49 @@ Example:
 * https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main
 * https://cdn.rawgit.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
 * https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl 
+
+## Content negotiation
+
+If git commit behind the permalink is recognized by the public CWL Viewer, then resolving it can perform [content negotiation](https://en.wikipedia.org/wiki/Content_negotiation) to various media types, either by using the [HTTP `Accept` header](https://tools.ietf.org/html/rfc7231#section-5.3.2), or by adding a `?format=` parameter to the URL (e.g. to force a particular representation for browsers).
+
+Note that some of these may perform HTTP redirects, so use `curl -L` or equivalent.
+
+| `Accept: ` | `?format=` | Description | 
+| ---------- | ---------- | ----------- |
+| `text/html`| `html`| Redirects to Browser view on workflow, e.g. https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main |
+| `application/json` | `json` | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
+| `text/turtle` | `turtle` |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
+| `application/ld+json` | `jsonld` | RDF [JSON-LD format](https://json-ld.org/) |
+| `application/rdf+xml` | `rdfxml` | [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) (not recommended) |
+| `image/svg+xml` | `svg` | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
+| `image/png` | `png` | Workflow diagram in bitmap PNG format |
+| `application/vnd.wf4ever.robundle+zip` | `ro` | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
+| `application/zip` | `zip` | (same as above) | 
+| `text/x-yaml` | `yaml` | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file, e.g. https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl |
+| `application/octet-stream` | `raw` | (same as above, works for any file in repository) |
+
+For example, using `curl` to request RDF in [Turtle format](https://www.w3.org/TR/turtle/):
+
+```
+curl -L -H "Accept: text/turtle" https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
+```
+
+Or to download the image representation to the file `workflow.svg`:
+
+```
+curl -o workflow.svg -L -H "Accept: image/svg+xml" https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
+```
+
+### Raw 
+
+If you use `curl` or `wget` without any content negotiation, the server will default to the `application/octet-stream` redirect to the raw YAML file in [CWL format](https://w3id.org/cwl/). If you are accessing the permalink with a browser it should redirect to the `text/html` view unless you force it with `?format=`, e.g. https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=raw
+
+Note that the raw redirects only works for repositories hosted at https://github.com/ or https://gitlab.com/
+
+### Packed workflows
+
+For the time being most of these representations are unfortunately not available for _packed workflows_ containing multiple workflows in the same CWL file, as the `#fragment` is not submitted as part of the HTTP protocol. The permalinks (including the fragment) can still be used as global identifiers.
+
 
 ## References
 
