@@ -31,17 +31,17 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 
 | `Accept: ` mediatype | `?format=` | Description | 
 | ---------- | ---------- | ----------- |
-| `text/html`| `html`| Redirects to Browser view on workflow |
-| `application/json` | `json` (but see [#166](https://github.com/common-workflow-language/cwlviewer/issues/166)) | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
-| `text/turtle` | `turtle` |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
-| `application/ld+json` | `jsonld` | RDF [JSON-LD format](https://json-ld.org/) |
+| `text/html`| [`html`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=html)| Redirects to Browser view on workflow |
+| `application/json` | [`json`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=json) (but see [#166](https://github.com/common-workflow-language/cwlviewer/issues/166)) | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
+| `text/turtle` | [`turtle`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=turtle) |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
+| `application/ld+json` | [`jsonld`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=jsonld) | RDF [JSON-LD format](https://json-ld.org/) |
 | `application/rdf+xml` | `rdfxml` | [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) (not recommended) |
-| `image/svg+xml` | `svg` | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
-| `image/png` | `png` | Workflow diagram in bitmap PNG format |
-| `application/vnd.wf4ever.robundle+zip` | `ro` | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
-| `application/zip` | `zip` | (same as above) | 
-| `text/x-yaml` | `yaml` | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
-| `application/octet-stream` | `raw` | (same as above) |
+| `image/svg+xml` | [`svg`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=svg) | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
+| `image/png` | [`png`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=png) | Workflow diagram in bitmap PNG format |
+| `application/vnd.wf4ever.robundle+zip` | [`ro`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=ro) | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
+| `application/zip` | [`zip`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=zip) | (same as above) | 
+| `text/x-yaml` | [`yaml`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=yaml) | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
+| `application/octet-stream` | [`raw`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=raw) | (same as above) |
 
 For example, using `curl` to request RDF in [Turtle format](https://www.w3.org/TR/turtle/):
 
