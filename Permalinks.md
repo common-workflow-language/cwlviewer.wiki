@@ -1,3 +1,5 @@
+* Permalink (for this page!): https://w3id.org/cwl/view
+
 ## Permalink URI scheme
 
 The CWL permalink URI scheme is composed like this:
