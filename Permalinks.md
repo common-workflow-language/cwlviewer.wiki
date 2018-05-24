@@ -10,7 +10,7 @@ The CWL permalink URI scheme is composed like this:
 * `{scheme}` - source code management protocol, currently only `git` supported:
   * `{commit}` - full git commit sha1 id (no branches or short commits allowed)
   * `{path}` - relative path to `.cwl` file within a checkout of that git commit
-  * `{?part=fragment}` - an optional fragment, e.g. `id="main"` within the file is `?part=main` in the URI
+  * `{?part=fragment}` - an optional fragment within packed workflows, e.g. `id="main"` within the file is `?part=main` in the permalink
 
 Any `git` permalinks are resolved using https://view.commonwl.org/git which  - if it knows about that particular git commit - will content-negotiate to provide various representations. Anyone can mint these permalinks for `.cwl` files for a given commit in any public or private git repository, given no uncommitted files or git submodules. 
 
