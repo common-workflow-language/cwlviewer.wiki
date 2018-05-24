@@ -4,13 +4,13 @@
 
 The CWL permalink URI scheme is composed like this:
 
-    https://w3id.org/cwl/view/{scheme}/{commit}/{path}#{anchor}
+    https://w3id.org/cwl/view/{scheme}/{commit}/{path}{?part=fragment}
 
 * `https://w3id.org/cwl/view/` fixed prefix at permalink service https://w3id.org/ (`/cwl` is our namespace)
 * `{scheme}` - source code management protocol, currently only `git` supported:
   * `{commit}` - full git commit sha1 id (no branches or short commits allowed)
   * `{path}` - relative path to `.cwl` file within a checkout of that git commit
-  * `#{fragment}` - an optional fragment, e.g. `#main` as-is from `cwltool --print-rdf` ; not passed on to server
+  * `{?part=fragment}` - an optional fragment, e.g. `#main` within the file is `?part=main` in the URI
 
 Any `git` permalinks are resolved using https://view.commonwl.org/git which  - if it knows about that particular git commit - will content-negotiate to provide various representations. Anyone can mint these permalinks for `.cwl` files for a given commit in any public or private git repository, given no uncommitted files or git submodules. 
 
@@ -67,8 +67,11 @@ Note that the raw redirects only works for repositories hosted at https://github
 
 ### Packed workflows
 
-For the time being most of these representations are unfortunately not available for _packed workflows_ containing multiple workflows in the same CWL file, as the `#fragment` is not submitted as part of the HTTP protocol. The permalinks (including the fragment) can still be used as global identifiers.
+For packed workflows (cwl files with more than one `Workflow`) it is needed to use the parameter `?part=fragment` where `fragment` correspond to the `#fragment` identifier as traditionally exposed in `--print-rdf` and when running with `cwltool`.
 
+Note that this means there is a mismatch between the URIs returned by the RDF representations (which use `#fragment` without `?part`) and the access URIs.
+
+For packed workflows the CWL Viewer is unable to resolve permalinks with `?part` except for `?format=raw`.
 
 ## References
 
