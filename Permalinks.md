@@ -18,12 +18,12 @@ Any `git` permalinks are resolved using https://view.commonwl.org/git which  - i
 
 Example:
 
-  * https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?part=main
+  * https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl
     
 ..which correspond to:
-* https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main
-* https://cdn.rawgit.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
-* https://raw.githubusercontent.com/common-workflow-language/workflows/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl 
+* https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl
+* https://cdn.rawgit.com/common-workflow-language/workflows/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl
+* https://raw.githubusercontent.com/common-workflow-language/workflows/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl 
 
 ## Content negotiation
 
@@ -33,33 +33,33 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 
 | `Accept: ` mediatype | `?format=` | Description | 
 | ---------- | ---------- | ----------- |
-| `text/html`| [`html`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=html)| Redirects to Browser view on workflow |
-| `application/json` | [`json`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=json) (but see [#166](https://github.com/common-workflow-language/cwlviewer/issues/166)) | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
-| `text/turtle` | [`turtle`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=turtle) |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
+| `text/html`| [`html`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=html)| Redirects to Browser view on workflow |
+| `application/json` | [`json`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=json) (but see [#166](https://github.com/common-workflow-language/cwlviewer/issues/166)) | [JSON](http://json.org/) according to the [CWL Viewer API](https://view.commonwl.org/apidocs) |
+| `text/turtle` | [`turtle`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=turtle) |  RDF [Turtle format](https://www.w3.org/TR/turtle/) as from `cwltool --print-rdf` | 
 | `application/ld+json` | [`jsonld`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=jsonld) | RDF [JSON-LD format](https://json-ld.org/) |
 | `application/rdf+xml` | `rdfxml` | [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) (not recommended) |
-| `image/svg+xml` | [`svg`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=svg) | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
-| `image/png` | [`png`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=png) | Workflow diagram in bitmap PNG format |
+| `image/svg+xml` | [`svg`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=svg) | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
+| `image/png` | [`png`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=png) | Workflow diagram in bitmap PNG format |
 | `application/vnd.wf4ever.robundle+zip` | [`ro`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=ro) | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
-| `application/zip` | [`zip`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=zip) | (same as above) | 
-| `text/x-yaml` | [`yaml`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=yaml) | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
-| `application/octet-stream` | [`raw`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=raw) | (same as above) |
+| `application/zip` | [`zip`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=zip) | (same as above) | 
+| `text/x-yaml` | [`yaml`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=yaml) | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
+| `application/octet-stream` | [`raw`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=raw) | (same as above) |
 
 For example, using `curl` to request RDF in [Turtle format](https://www.w3.org/TR/turtle/):
 
 ```
-curl -L -H "Accept: text/turtle" https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
+curl -L -H "Accept: text/turtle" https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl
 ```
 
 Or to download the image representation to the file `workflow.svg`:
 
 ```
-curl -o workflow.svg -L -H "Accept: image/svg+xml" https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl
+curl -o workflow.svg -L -H "Accept: image/svg+xml" https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl
 ```
 
 ### Raw 
 
-If you use `curl` or `wget` without any content negotiation, the server will default to the `application/octet-stream` redirect to the raw YAML file in [CWL format](https://w3id.org/cwl/). If you are accessing the permalink with a browser it should redirect to the `text/html` view unless you force it with `?format=`, e.g. https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=raw
+If you use `curl` or `wget` without any content negotiation, the server will default to the `application/octet-stream` redirect to the raw YAML file in [CWL format](https://w3id.org/cwl/). If you are accessing the permalink with a browser it should redirect to the `text/html` view unless you force it with `?format=`, e.g. https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=raw
 
 In theory `?format=raw` should work for any file in that git repository. (but see [#167](https://github.com/common-workflow-language/cwlviewer/issues/167))
 
@@ -67,7 +67,7 @@ Note that the raw redirects only works for repositories hosted at https://github
 
 ### Packed workflows
 
-For packed workflows (cwl files with more than one `Workflow`) it is needed to use the parameter `?part=fragment` where `fragment` correspond to the `#fragment` identifier as traditionally exposed in `--print-rdf` and when running with `cwltool`.
+For packed workflows (cwl files with more than one `Workflow`) to disambiguate it is needed to use the parameter `?part=fragment` where `fragment` correspond to the `#fragment` identifier as traditionally exposed in `--print-rdf` and when running with `cwltool`.
 
 Note that this means there is a mismatch between the URIs returned by the RDF representations (which use `#fragment` without `?part`) and the access URIs.
 
