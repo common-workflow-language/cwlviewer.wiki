@@ -18,7 +18,7 @@ Any `git` permalinks are resolved using https://view.commonwl.org/git which  - i
 
 Example:
 
-  * https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl#main
+  * https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?part=main
     
 ..which correspond to:
 * https://view.commonwl.org/workflows/github.com/common-workflow-language/workflows/blob/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl%23main
