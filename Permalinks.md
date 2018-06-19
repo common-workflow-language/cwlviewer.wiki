@@ -16,6 +16,12 @@ In the CWL viewer here are some cases where you would rather want to link to the
 * If you are communicating with someone about rapid changes to a workflow (e.g. github pull request, Gitter chat)
 * Linking from your lab homepage, as you want the latest info shown. You probably want to wait with that until your workflow has stabilized (and thus also it's filename within the git repository).
 
+## How does it work?
+
+Our permalinks use HTTP redirects from https://w3id.org/ - in case the CWL Viewer at some point moves from https://view.commonwl.org/ or permalinks are minted in other instances of the viewer.
+
+The CWL Viewer loops through all its [known workflows](https://view.commonwl.org/workflows) to find the matching commit (and thus its git repo).  Note that the implementation does not currently inspect the history of the older git commits, and so you **have to click the permalink once** to force the particular commit to be added to the list of known workflows in case that git repository later moves on.
+
 
 ## Permalink URI scheme
 
