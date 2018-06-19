@@ -22,6 +22,8 @@ Our permalinks use HTTP redirects from https://w3id.org/ - in case the CWL Viewe
 
 The CWL Viewer loops through all its [known workflows](https://view.commonwl.org/workflows) to find the matching commit (and thus its git repo).  Note that the implementation does not currently inspect the history of the older git commits, and so you **have to click the permalink once** to force the particular commit to be added to the list of known workflows in case that git repository later moves on.
 
+When maintaining the CWL Viewer we do our best to ensure that the workflows stay registered. If this for some reason fail you can also navigate to the CWL file in that particular commit in GitHub/GitLab and re-register the historic workflow with CWL Viewer.
+
 
 ## Permalink URI scheme
 
