@@ -1,5 +1,22 @@
 * Permalink (for this page!): https://w3id.org/cwl/view
 
+A [permalink](https://en.wikipedia.org/wiki/Permalink) is a permanent, static hyperlink to a particular web resource. The permalink URL might differ from the page URL you see in the browser address bar. When provided, you should use the permalink for:
+
+* Bookmarking
+* Citing, e.g. from an academic paper
+* Linking, e.g. from documentation
+
+In CWL Viewer we make permalinks that indicate the workflow in that particular version (git commit). The normal page URIs in the CWL Viewer can be fluctual, as they reference external git repositories and branches that change over time. And so a page URL that works today, may not work next week (the CWL file is deleted in git), or may show quite a different workflow (the CWL file changed).
+
+Shown in the bottom of a workflow page are buttons (`[turtle] [png]` etc) for retrieving the workflow metadata or diagram. These use format-specific permalinks to indicate the particular version the metadata/diagram came from. This mean these permalinks can be used as "retrievedFrom" references.
+
+In the CWL viewer here are some cases where you would rather want to link to the page URL instead of the permalink:
+
+* From a GitHub README (e.g. to embed the most current diagram)
+* If you are communicating with someone about rapid changes to a workflow (e.g. github pull request, Gitter chat)
+* Linking from your lab homepage, as you want the latest info shown. You probably want to wait with that until your workflow has stabilized (and thus also it's filename within the git repository).
+
+
 ## Permalink URI scheme
 
 The CWL permalink URI scheme is composed like this:
