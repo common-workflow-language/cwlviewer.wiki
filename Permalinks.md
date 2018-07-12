@@ -65,7 +65,7 @@ Note that some of these may perform HTTP redirects, so use `curl -L` or equivale
 | `application/rdf+xml` | `rdfxml` | [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) (not recommended) |
 | `image/svg+xml` | [`svg`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=svg) | Workflow diagram in vector-based [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (recommended) |
 | `image/png` | [`png`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=png) | Workflow diagram in bitmap PNG format |
-| `application/vnd.wf4ever.robundle+zip` | [`ro`](https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl?format=ro) | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
+| `application/vnd.wf4ever.robundle+zip` | [`ro`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=ro) | [Research Object Bundle](https://w3id.org/bundle/) containing workflow, visualizations, manifest and annotations |
 | `application/zip` | [`zip`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=zip) | (same as above) | 
 | `text/x-yaml` | [`yaml`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=yaml) | Redirect to [yaml](http://www.yaml.org/) view of the underlying CWL file |
 | `application/octet-stream` | [`raw`](https://w3id.org/cwl/view/git/08308b3e425e952445d669d6d8e429018d02037b/workflows/hello/hello.cwl?format=raw) | (same as above) |
