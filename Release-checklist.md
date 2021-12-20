@@ -1,0 +1,6 @@
+- [ ] Any dependency that can be updated?
+- [ ] Check for open pull requests
+- [ ] GitHub milestone?
+- [ ] Update changelog file
+- [ ] Update Maven version in pom.xml
+- [ ] Create a tag
